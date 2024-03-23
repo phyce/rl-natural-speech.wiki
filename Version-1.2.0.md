@@ -15,4 +15,4 @@ Natural Speech now mutes chat that has been filtered out by [Spam Filter](https:
 - In-game voice input now popups with the existing voice set.
   
   ![java_2024-03-23_14-30-00](https://github.com/phyce/rl-natural-speech/assets/1916460/f42874a3-778b-4a08-81de-399ade4395b0)
-- Lots of bug fixes!
+- Lots of bug fixes, memory optimizations, performance optimizations, stability improvements
